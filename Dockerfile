@@ -1,5 +1,5 @@
 # syntax = docker/dockerfile:experimental
-FROM tensorflow/tensorflow:2.9.1
+FROM tensorflow/tensorflow:2.22.1
 ARG VERSION=3.1.0
 ARG TZ=Europe/Kiev
 ARG TEST_IMAGE_URL=https://raw.githubusercontent.com/ria-com/nomeroff-net/v3.1.0/data/examples/oneline_images/example1.jpeg
